@@ -1,0 +1,308 @@
+/* --- RESET & BASIC LAYOUT --- */
+.homepage-wrapper {
+    background-color: whitesmoke;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background-color: royalblue;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Search Form */
+.hero-search-form {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    position: relative;
+    border-radius: 50px;
+    overflow: hidden;
+    background: white; /* Đảm bảo nền trắng */
+}
+
+.hero-search-input {
+    flex: 1;
+    padding: 15px 25px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+}
+
+.hero-search-btn {
+    background-color: darkorange;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.hero-search-btn:hover {
+    background-color: orangered;
+}
+
+/* Hero Actions */
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-hero {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary-hero {
+    background-color: white;
+    color: royalblue;
+}
+
+.btn-primary-hero:hover {
+    background-color: lightgrey;
+}
+
+.btn-outline-hero {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-outline-hero:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* --- RECENT SECTION (CHỨA SLIDER) --- */
+.recent-section {
+    padding: 60px 0 40px 0;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin: 0;
+}
+
+.view-all-link {
+    color: royalblue;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-all-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== Carousel layout ===== */
+.carousel-empty {
+    list-style: none;
+    padding: 24px;
+    text-align: center;
+    font-style: italic;
+    color: gray;
+}
+
+.carousel-wrapper {
+    display: flex;
+    align-items: center;          /* căn giữa dọc nút + track */
+    width: 100%;
+    gap: 12px;
+}
+
+.carousel-track-container {
+    flex: 1;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.45s ease;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* ===== Slides ===== */
+.carousel-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+    padding: 4px;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .carousel-slide {
+        min-width: 50%;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .carousel-slide {
+        min-width: 33.3333%;
+    }
+}
+
+/* ===== Buttons ===== */
+.carousel-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+    background: #f3f6ff;
+}
+
+.carousel-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* Dots Nav */
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    gap: 8px;
+}
+
+.carousel-indicator {
+    border: none;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: lightgray;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.carousel-indicator.active {
+    background: royalblue;
+    transform: scale(1.2);
+}
+
+/* --- REPORT ITEM STYLES (CARD GIAO DIỆN) --- */
+.report-item {
+    padding: 20px;
+    
+    /* Auto height để co giãn theo nội dung, giúp căn giữa dọc hiệu quả */
+    min-height: 190px; 
+    min-width: 300px;
+    
+}
+
+
+/* --- PROCESS SECTION --- */
+.process-section {
+    background-color: white;
+    padding: 60px 0;
+    margin-top: 40px;
+    border-top: 1px solid gainsboro;
+}
+
+.text-center { text-align: center; }
+
+.process-steps {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.step-item {
+    flex: 1;
+    text-align: center;
+    padding: 0 15px;
+    min-width: 200px;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background-color: royalblue;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0 auto 15px auto;
+}
+
+.step-line {
+    flex: 1;
+    height: 2px;
+    background-color: gainsboro;
+    margin-top: 20px;
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .step-line { display: block; }
+}
+
+.step-item h4 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.step-item p {
+    color: dimgray;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE GENERAL */
+@media (max-width: 768px) {
+    .hero-title { font-size: 1.8rem; }
+    .hero-actions { flex-direction: column; }
+    .btn-hero { justify-content: center; }
+    .hero-search-form { flex-direction: column; border-radius: 8px; padding: 5px; }
+    .hero-search-btn { width: 100%; padding: 12px; border-radius: 4px; margin-top: 5px; justify-content: center; }
+}

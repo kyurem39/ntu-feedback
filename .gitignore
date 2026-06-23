@@ -1,0 +1,23 @@
+# Email connection config containing secrets
+includes/mail_config.php
+
+# User uploads
+assets/uploads/comments/*
+assets/uploads/reports/*
+assets/uploads/avatar/*
+!assets/uploads/avatar/default.png
+
+# IDEs and editors configuration
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,247 @@
+.manage-page {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.manage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid whitesmoke;
+    padding-bottom: 15px;
+}
+
+.manage-title {
+    margin: 0;
+    font-size: 22px;
+    color: midnightblue;
+}
+
+.manage-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 992px) {
+    .manage-grid {
+        grid-template-columns: 3fr 2fr;
+    }
+}
+
+.manage-card {
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid lightgray;
+}
+
+.card-title {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: darkslategrey;
+    text-transform: uppercase;
+}
+
+.highlight-card {
+    background-color: ghostwhite;
+    border-color: lightgray;
+}
+
+.status-card {
+    border: 1px solid lightblue;
+    background-color: azure;
+}
+
+.info-row {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.info-content {
+    background-color: whitesmoke;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.6;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: dimgray;
+}
+
+.form-select,
+.form-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.form-select:focus,
+.form-input:focus {
+    border-color: royalblue;
+    outline: none;
+}
+
+.status-select {
+    font-weight: bold;
+    color: midnightblue;
+}
+
+.form-row-check {
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.btn-full {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.current-assignee {
+    font-size: 13px;
+    margin-bottom: 10px;
+    padding: 8px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+}
+
+.alert {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.alert-success { background: honeydew; color: forestgreen; border: 1px solid palegreen; }
+.alert-error { background: mistyrose; color: firebrick; border: 1px solid lightpink; }
+.status-timeline {
+    position: relative;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.status-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 7px;
+    width: 2px;
+    background-color: lightgray;
+    border-radius: 2px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 35px;
+    padding-bottom: 25px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 0;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background-color: white;
+    border: 3px solid royalblue;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+.timeline-item:first-child .timeline-marker {
+    background-color: royalblue;
+    border-color: lightblue;
+    border: 1px solid lightgray;
+}
+
+.timeline-date {
+    font-size: 12px;
+    color: gray;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.timeline-title {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+.timeline-meta {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 6px;
+}
+
+.timeline-note {
+    background-color: whitesmoke;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: darkslategrey;
+    border-left: 3px solid lightgray;
+}
+
+.manage-danger {
+    border: 1px solid #fecaca;
+    background-color: #fef2f2;
+}
+
+.danger-title {
+    color: red;
+}
+
+.danger-desc {
+    font-size: 0.9rem;
+    color: #7f1d1d;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.danger-label {
+    color: #991b1b;
+}
+
+.danger-input {
+    border-color: #fca5a5;
+    background-color: #fff;
+}
+
+/* nút xóa */
+.btn-danger {
+    background-color: #dc2626;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}

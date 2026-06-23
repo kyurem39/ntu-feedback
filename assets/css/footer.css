@@ -1,0 +1,139 @@
+.footer {
+    background-color: black; 
+    color: white;            
+    padding-top: 40px;
+    padding-bottom: 20px;
+    font-size: 14px;
+    
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .footer-container {
+        flex-direction: row;        
+        justify-content: space-between;
+        align-items: flex-start;    
+        gap: 50px;
+    }
+}
+
+.footer-title {
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: royalblue; 
+    border-bottom: 2px solid dimgray;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.footer-desc {
+    line-height: 1.5;
+    color: lightgray;
+    margin: 0px;
+}
+
+.footer-copyright {
+    color: gray;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-item {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 12px;
+    color: lightgray;
+    line-height: 1.5;
+}
+
+.footer-icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    stroke: royalblue; 
+    flex-shrink: 0;    
+    position: relative;
+    top: 2px;          
+}
+
+.footer-item a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-item a:hover {
+    color: royalblue;
+    text-decoration: underline;
+}
+
+.footer-phones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.separator {
+    color: gray;
+}
+
+.footer-bottom {
+    background-color: #1F2C42;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.scroll-top-btn {
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 99;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.scroll-top-btn--visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top-btn:hover {
+    background-color: darkblue;  
+}
+
+.scroll-top-btn svg {
+    width: 24px;
+    height: 24px;
+}

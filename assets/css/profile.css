@@ -1,0 +1,350 @@
+/* Container chung */
+.profile-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .profile-page {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+/* --- CỘT TRÁI: SIDEBAR (30%) --- */
+.profile-sidebar {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .profile-sidebar {
+        width: 320px;
+        flex-shrink: 0;
+    }
+}
+
+.profile-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    padding: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+/* Avatar Section */
+.avatar-section {
+    text-align: center;
+}
+
+.avatar-wrapper {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+}
+
+.profile-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid whitesmoke;
+    border: 1px solid lightgray;
+}
+
+.avatar-upload-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: white;
+    border: 2px solid lightgray;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: gray; 
+}
+
+.avatar-upload-btn:hover {
+    background: whitesmoke;
+}
+
+.profile-name {
+    margin: 0;
+    font-size: 18px;
+    color: black;
+}
+
+.profile-role {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: dimgray;
+}
+
+/* Form & Tabs */
+.tabs-control {
+    display: flex;
+    border-bottom: 1px solid whitesmoke;
+    margin-bottom: 15px;
+}
+
+.tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    color: gray;
+    border-bottom: 2px solid transparent;
+}
+
+.tab-btn.active {
+    color: royalblue;
+    border-bottom-color: royalblue;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: dimgray;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.input-disabled {
+    background: whitesmoke;
+    color: gray;
+    cursor: not-allowed;
+}
+
+.btn-full {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* --- CỘT PHẢI: MAIN (70%) --- */
+.profile-main {
+    flex: 1;
+    width: 100%; /* Fix width on mobile */
+}
+
+/* Alert Messages */
+.alert {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.alert-error {
+    background: mistyrose;
+    color: crimson;
+    border: 1px solid lightpink;
+}
+
+.alert-success {
+    background: honeydew;
+    color: seagreen;
+    border: 1px solid palegreen;
+}
+
+/* History List */
+.history-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.history-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.badge-count {
+    background: gainsboro;
+    color: black;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.history-list-wrapper {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    padding: 20px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 0;
+    color: gray;
+}
+
+/* Table Style */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px; /* Ép cuộn ngang trên mobile */
+}
+
+.history-table th {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 2px solid whitesmoke;
+    color: dimgray;
+    font-size: 13px;
+}
+
+.history-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid whitesmoke;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.history-table tr:last-child td {
+    border-bottom: none;
+}
+
+.cell-title {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}
+
+.status-badge {
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-view {
+    text-decoration: none;
+    color: royalblue;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border: 1px solid royalblue;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.btn-view:hover {
+    background: royalblue;
+    color: white;
+}
+
+.checkbox-group-wrapper {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: small;
+}
+
+.form-group-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group-checkbox input[type="checkbox"] {
+    width: auto; /* Trả lại kích thước gốc cho checkbox */
+    cursor: pointer;
+}
+
+.form-group-checkbox label {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* --- VIEW MODE (CHẾ ĐỘ XEM) --- */
+.profile-view-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.view-item {
+    border-bottom: 1px solid whitesmoke;
+    padding-bottom: 10px;
+}
+
+.view-item:last-child {
+    border-bottom: none;
+}
+
+.view-label {
+    display: block;
+    font-size: 13px;
+    color: dimgray;
+    margin-bottom: 4px;
+}
+
+.view-value {
+    font-size: 15px;
+    color: black;
+    font-weight: 500;
+}
+
+.view-link {
+    color: royalblue;
+    text-decoration: none;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
+
+/* Thiết lập kích thước cho icon bên trong */
+.avatar-upload-btn-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Hiệu ứng hover (tùy chọn) */
+.avatar-upload-btn:hover .avatar-upload-btn-icon {
+  color: dimgray; /* Sử dụng tên màu (named color) */
+}

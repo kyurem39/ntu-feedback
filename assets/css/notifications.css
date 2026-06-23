@@ -1,0 +1,224 @@
+/* assets/css/notifications.css */
+
+.notif-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.badge-count {
+    background: crimson;
+    color: white;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    vertical-align: middle;
+}
+
+/* Tabs */
+.notif-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-item {
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #555;
+    background: white;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.2s;
+    border: 1px solid lightgray
+}
+
+.tab-item.active {
+    background: #e7f3ff;
+    color: #1877f2;
+}
+
+/* List Items */
+.notif-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.notif-item {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background 0.2s;
+    background: white;
+    border: 1px solid lightgray
+}
+
+.notif-item:hover {
+    background-color: #f9f9f9;
+}
+
+/* Item chưa đọc: Nền xanh nhạt + đậm */
+.notif-item.unread {
+    background-color: #eef6ff;
+}
+.notif-item.unread .notif-message {
+    font-weight: bold;
+    color: #000;
+}
+
+/* Icons box */
+.notif-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+.notif-icon-box.reply { background: #e4e6eb; color: #1c1e21; }
+.notif-icon-box.status { background: #e7f3ff; color: #1877f2; }
+.notif-icon-box.assign { background: #fff8c5; color: #f5c33b; }
+
+/* Content */
+.notif-content {
+    flex: 1;
+}
+
+.notif-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.notif-message {
+    font-size: 15px;
+    margin-bottom: 4px;
+    line-height: 1.4;
+    color: #333;
+}
+
+.notif-time {
+    font-size: 12px;
+    color: #888;
+}
+
+.notif-item.unread .notif-time {
+    color: #1877f2;
+}
+
+/* Actions buttons */
+.notif-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 10px;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+}
+.notif-item:hover .notif-actions {
+    opacity: 1;
+}
+
+.check-icon { color: #1877f2; }
+.check-icon:hover { background: #1877f2; color: white; }
+
+.trash-icon { color: #dc3545; }
+.trash-icon:hover { background: #dc3545; color: white; }
+
+/* Global Actions */
+.btn-text {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #1877f2;
+    font-size: 13px;
+    padding: 0;
+}
+.btn-text.text-danger { color: #dc3545; }
+.btn-text:hover { text-decoration: underline; }
+.sep { color: #ccc; margin: 0 5px; font-size: 12px; }
+
+.empty-state {
+    text-align: center;
+    padding: 40px 0;
+    color: #777;
+}
+
+.btn-icon.unread-icon {
+    color: #005bbb; /* Màu xanh dương */
+    font-size: 10px; /* Nhỏ hơn nút check một chút */
+    line-height: 1;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.pagination a {
+    padding: 6px 14px;
+    background: #005bbb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.pagination span {
+    font-size: 14px;
+}
+
+/* Định dạng chung cho SVG bên trái (Loại thông báo) */
+.notif-svg {
+    width: 20px;
+    height: 20px;
+    display: block; /* Đảm bảo không bị khoảng trắng thừa */
+}
+
+/* Định dạng cho SVG trong các nút hành động (Check, Mail, Trash) */
+.action-svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Cập nhật style cho nút button để căn giữa SVG */
+.btn-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.btn-icon:hover {
+    background-color: lightgray;
+}
+
+/* Màu sắc cụ thể khi hover */
+.check-icon:hover {
+    color: green;
+}
+
+.unread-icon:hover {
+    color: royalblue;
+}
+
+.trash-icon:hover {
+    color: red;
+}

@@ -1,0 +1,95 @@
+.header {
+    background: #005bbb;
+    color: white;
+}
+
+.header .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 7px 0;
+}
+
+.header .logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Wrapper giữ icon và số */
+.notification-icon-wrapper {
+    position: relative; /* Quan trọng: để badge căn theo khung này */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #333; /* Màu icon chuông */
+}
+
+/* Vòng tròn số màu đỏ */
+.notification-badge {
+    position: absolute;
+    top: -10px;   /* Đẩy lên trên */
+    right: -5px; /* Đẩy sang phải */
+    background-color: red; /* Dùng màu named color theo yêu cầu */
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 50%; /* Bo tròn */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white; /* Viền trắng nhỏ tạo khoảng cách với icon */
+    z-index: 10;
+}
+
+/* Container chứa Chuông, Avatar và Burger */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Khoảng cách giữa các icon */
+    z-index: 101; /* Luôn nổi lên trên */
+}
+
+/* Sửa lại màu chuông thành trắng để nổi trên nền xanh */
+.notification-icon-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white !important; /* QUAN TRỌNG: Đổi màu icon thành trắng */
+    text-decoration: none;
+}
+
+.notification-icon-wrapper:hover {
+    opacity: 0.8;
+}
+
+/* Đảm bảo dropdown avatar không bị khuất */
+.user-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Trong file header.css */
+
+.header .header-content {
+    display: flex;
+    align-items: center;
+    /* Xóa hoặc comment dòng justify-content cũ nếu có */
+    /* justify-content: space-between; <--- XÓA DÒNG NÀY */ 
+    padding: 0 15px; /* Thêm chút padding nếu cần */
+}

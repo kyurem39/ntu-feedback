@@ -1,0 +1,944 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.report-main {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.report-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+    border-bottom: 2px solid whitesmoke;
+    padding-bottom: 15px;
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media (min-width: 768px) {
+    .report-grid {
+        grid-template-columns: 300px 1fr;
+    }
+}
+
+.report-meta {
+    background-color: ghostwhite;
+    padding: 15px;
+    border-radius: 6px;
+    height: fit-content;
+}
+
+.report-meta table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-meta td {
+    padding: 8px 0;
+    vertical-align: top;
+    font-size: 14px;
+    border-bottom: 1px solid gainsboro;
+}
+
+.report-meta tr:last-child td {
+    border-bottom: none;
+}
+
+.report-meta .label {
+    font-weight: bold;
+    color: dimgray;
+    width: 90px;
+}
+
+.report-meta a {
+    color: royalblue;
+    text-decoration: none;
+}
+
+.report-meta .small.muted {
+    font-size: 12px;
+    color: gray;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+.card h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: darkslategrey;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.content-card .report-content {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    white-space: pre-wrap;
+}
+
+.attachments-list {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 15px;
+}
+
+@media (min-width: 768px) {
+    .attachments-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.attachment-item {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 6px;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    overflow: hidden;
+}
+
+.attachment-item:hover {
+    border-color: royalblue;
+    background-color: ghostwhite;
+}
+
+.attachment-thumb {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.attachment-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.file-icon {
+    font-size: 24px;
+    user-select: none;
+}
+
+.attachment-meta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    margin-right: 10px;
+}
+
+.attachment-name {
+    margin-bottom: 3px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.attachment-name a {
+    text-decoration: none;
+    color: royalblue;
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.attachment-name a:hover {
+    text-decoration: underline;
+}
+
+.attachment-sub {
+    font-size: 12px;
+    color: gray;
+    white-space: nowrap;
+}
+
+.attachment-actions {
+    flex-shrink: 0;
+}
+
+.btn-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: whitesmoke;
+    color: dimgray;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+    text-decoration: none;
+}
+
+.btn-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    transition: transform 0.2s ease;
+}
+
+.btn-icon:hover {
+    background-color: aliceblue;
+    color: royalblue;
+    border-color: lightblue;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px lightgray;
+}
+
+.btn-icon:hover svg {
+    transform: translateY(1px);
+}
+
+.history-section {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.history-section h3, 
+.comments-section h3 {
+    margin-top: 0;
+    border-bottom: 2px solid whitesmoke;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: darkslategrey;
+}
+
+.history-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.history-item {
+    border-bottom: 1px solid whitesmoke;
+    padding: 12px 0;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.history-left {
+    flex: 1;
+}
+
+.history-status {
+    font-weight: bold;
+    color: #333;
+}
+
+.history-note {
+    font-size: 13px;
+    color: dimgray;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+.history-right {
+    text-align: right;
+    font-size: 13px;
+}
+
+.history-time {
+    color: gray;
+}
+
+.history-by {
+    color: #333;
+    font-weight: 500;
+}
+
+.comments-section {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    padding: 20px;
+}
+
+.report-card.error {
+    background-color: mistyrose;
+    color: firebrick;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 1px solid lightpink;
+}
+
+.comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: inherit;
+    margin-bottom: 10px;
+}
+
+.comment-form textarea:focus {
+    border-color: royalblue;
+    outline: none;
+}
+
+.comment-form-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.internal-toggle {
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+}
+
+.comment-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.comments-list {
+    margin-top: 30px;
+}
+
+.comment-item {
+    display: flex;
+    align-items: flex-start; /* Avatar luôn ở trên cùng */
+    margin: 15px 0;
+}
+
+.comment-item::before {
+    content: '';
+    display: block;
+}
+
+.comment-left {
+    flex-shrink: 0;
+}
+
+.comment-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid lightgray;
+}
+
+.comment-right {
+    position: relative;
+    margin-left: 8px;
+}
+
+.comment-card {
+    width: fit-content;
+    max-width: 90%;
+    background-color: ghostwhite;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px lightgray;
+}
+
+.comment-meta {
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.comment-author {
+    color: royalblue;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.comment-time {
+    font-size: 12px;
+    color: gray;
+}
+
+.tag.internal {
+    background-color: peru;
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.comment-body {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 8px;
+    word-break: break-word;
+}
+
+.comment-actions {
+    font-size: 13px;
+}
+
+.reply-btn {
+    background: none;
+    border: none;
+    color: dimgray;
+    cursor: pointer;
+    padding: 0;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.reply-btn:hover {
+    color: royalblue;
+    text-decoration: underline;
+}
+
+.hint {
+    color: dimgray;
+    font-style: italic;
+    text-align: center;
+    padding: 10px;
+}
+
+.internal-hidden {
+    background-color: whitesmoke;
+    color: gray;
+    padding: 10px;
+    border: 1px dashed lightgray;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-manage-action {
+    background-color: darkorange;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-manage-action:hover {
+    background-color: orangered;
+}
+
+.btn-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+@media (max-width: 480px) {
+    .page-navigation {
+        display: flex;
+        flex-direction: row; 
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .page-navigation a {
+        flex: 1;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        padding-left: 5px;
+        padding-right: 5px;
+        white-space: nowrap;
+        font-size: 13px;
+    }
+}
+
+.status-timeline {
+    position: relative;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.status-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 7px;
+    width: 2px;
+    background-color: lightgray;
+    border-radius: 2px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 35px;
+    padding-bottom: 25px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 0;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background-color: white;
+    border: 3px solid royalblue;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+.timeline-item:first-child .timeline-marker {
+    background-color: royalblue;
+    border-color: lightblue;
+    box-shadow: 0 0 0 3px aliceblue;
+}
+
+.timeline-date {
+    font-size: 12px;
+    color: gray;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.timeline-title {
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+.timeline-meta {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 6px;
+}
+
+.timeline-note {
+    background-color: whitesmoke;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: darkslategrey;
+    border-left: 3px solid lightgray;
+}
+
+.last-update-toggle {
+    background-color: aliceblue;
+    border: 1px solid lightsteelblue;
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    user-select: none;
+}
+
+.last-update-toggle:hover {
+    background-color: lavender;
+    box-shadow: 0 2px 5px lightgray;
+}
+
+.last-update-info {
+    font-size: 14px;
+    color: midnightblue;
+}
+
+.update-label {
+    color: dimgray;
+    margin-right: 5px;
+}
+
+.update-content {
+    color: royalblue;
+    font-weight: bold;
+}
+
+.update-time {
+    color: gray;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.update-icon svg {
+    transition: transform 0.3s ease;
+    stroke: dimgray;
+}
+
+.last-update-toggle.active .update-icon svg {
+    transform: rotate(180deg);
+}
+
+.history-dropdown-content {
+    display: none;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-top: none;
+    background-color: transparent;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+    .last-update-info {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+    .update-time {
+        margin-left: 0;
+    }
+}
+
+/* --- VẼ NHÁNH CÂY (TREE BRANCHES) --- */
+
+/* Chỉ áp dụng vẽ nhánh cho các comment nằm trong .comment-right (tức là comment con) */
+.comment-right > .comment-item {
+    position: relative;
+}
+
+/* 1. Vẽ đường DỌC (Thân cây) */
+.comment-right.has-children::before {
+    content: "";
+    position: absolute;
+    /* Bắt đầu từ khoảng dưới avatar cha một chút */
+    top: 50px; 
+    /* Kéo dài xuống hết chiều cao của container */
+    bottom: 80px; 
+    /* Canh lề trái để thẳng hàng với avatar (Avatar 40px + Gap) */
+    left: -29px; 
+    width: 2px;
+    background-color: gainsboro;
+    z-index: 0;
+}
+
+.comment-right > .comment-item::before {
+    content: "";
+    position: absolute;
+    /* Canh giữa chiều cao Avatar con (Avatar 40px / 2 = 20px) */
+    top: 20px; 
+    /* Bắt đầu từ trục dọc */
+    left: -29px; 
+    /* Độ dài nhánh ngang */
+    width: 20px; 
+    height: 2px;
+    background-color: gainsboro;
+    z-index: 1;
+}
+
+/* --- XỬ LÝ PHẦN TỬ CUỐI CÙNG (LAST CHILD) --- */
+/* Để đường dọc không bị thừa xuống dưới ở mục cuối cùng */
+
+
+/* Ẩn thanh ngang cũ của phần tử cuối vì đã vẽ gộp vào ::before ở trên */
+.comment-right > .comment-item:last-child::after {
+    content: "";
+    position: absolute;
+    /* Đè lên trục dọc */
+    left: -31px; 
+    width: 6px; /* Rộng hơn trục một chút để che kín */
+    /* Bắt đầu từ ngay dưới nhánh ngang */
+    top: 22px; 
+    bottom: 0;
+    background-color: white; /* Màu nền trùng với màu trang web */
+    z-index: 1;
+}
+
+/* --- RESPONSIVE: CUỘN NGANG TRÊN MOBILE --- */
+@media (max-width: 600px) {
+    /* Container chính chứa toàn bộ danh sách */
+    .comments-list {
+        display: block;
+        width: 100%;
+        overflow-x: auto; /* Cho phép cuộn ngang */
+        
+        /* Giúp cuộn mượt hơn trên iOS */
+        -webkit-overflow-scrolling: touch; 
+        
+        /* Thêm chút khoảng trống bên dưới để thanh cuộn không che nội dung */
+        padding-bottom: 15px; 
+    }
+
+    /* Thiết lập chiều rộng tối thiểu cho các bình luận cấp cao nhất (Root).
+       Điều này ép trình duyệt phải mở rộng khung hình ra khỏi màn hình điện thoại
+       để chứa đủ các nhánh con thụt lề sâu bên trong.
+    */
+    .comments-list > .comment-item {
+        /* Bạn có thể tăng/giảm số này tùy vào độ sâu tối đa của bình luận.
+           600px đủ rộng để hiển thị khoảng 5-6 cấp trả lời mà không bị nát chữ.
+        */
+        min-width: 600px; 
+    }
+}
+
+/* --- LIÊN KẾT PROFILE TRONG BÌNH LUẬN --- */
+
+/* 1. Link bao quanh Avatar */
+.comment-avatar-link {
+    display: block; /* Đảm bảo link bao trọn ảnh */
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.comment-avatar-link:hover {
+    opacity: 0.8; /* Hiệu ứng mờ nhẹ khi rê chuột */
+}
+
+/* 2. Link tên tác giả */
+.comment-author-link {
+    color: inherit; /* Giữ nguyên màu chữ gốc (thường là đen) */
+    text-decoration: none; /* Bỏ gạch chân mặc định */
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.comment-author-link:hover {
+    color: royalblue; /* Đổi màu xanh khi rê chuột để báo hiệu là link */
+    text-decoration: underline;
+}
+
+/* comment attachment */
+.comment-file {
+    margin-top: 10px;
+}
+
+.comment-drop {
+    border: 2px dashed lightgray;
+    border-radius: 6px;
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    background: whitesmoke;
+}
+
+.comment-drop:hover {
+    background: aliceblue;
+}
+
+.comment-drop input {
+    display: none;
+}
+
+.file-list {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 6px 8px;
+}
+
+.file-item img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.file-icon {
+    width: 40px;
+    height: 40px;
+    background: gainsboro;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-item span {
+    flex: 1;
+    font-size: 13px;
+    word-break: break-all;
+}
+
+.file-item button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: crimson;
+    font-size: 14px;
+}
+
+.file-error {
+    margin-top: 6px;
+    font-size: 13px;
+    color: crimson;
+}
+
+/* ===== COMMENT ATTACHMENTS ===== */
+
+.comment-attachments {
+    margin: 8px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.comment-attachment {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: whitesmoke;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 6px 8px;
+}
+
+.comment-attachment-thumb {
+    width: 44px;
+    height: 44px;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: gainsboro;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.comment-attachment-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.comment-attachment-thumb.file {
+    font-size: 20px;
+}
+
+.comment-attachment-meta {
+    flex: 1;
+    font-size: 13px;
+    word-break: break-all;
+}
+
+.comment-attachment-meta a {
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.comment-attachment-meta a:hover {
+    text-decoration: underline;
+}
+
+.comment-attachment-sub {
+    font-size: 12px;
+    color: gray;
+    margin-top: 2px;
+}
+
+/* ===== REPLY PREVIEW BOX ===== */
+
+.reply-preview {
+    border: 1px solid lightgray;
+    border-left: 4px solid steelblue;
+    background: whitesmoke;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.reply-preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.reply-preview-header button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: gray;
+}
+
+.reply-preview-header button:hover {
+    color: black;
+}
+
+.reply-preview-body {
+    color: #333;
+    line-height: 1.4;
+    max-height: 80px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
